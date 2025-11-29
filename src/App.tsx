@@ -12,6 +12,7 @@ import Footer from "./components/Footer";
 import MovieOverlay from "./components/MovieOverlay";
 import axios from "axios";
 import TvOverlay from "./components/TvOverlay";
+import Counter from "./pages/Counter";
 
 const App = () => {
   const [searchResults, setSearchResults] = useState<DataTypes[]>([]); //* to store the searched results from api
@@ -83,7 +84,8 @@ const App = () => {
             <>
             <Routes>
               <Route path="/" element={<Home handleMovieClick={handleMovieClick}/>} />
-              <Route path="movies" element={<Movies handleMovieClick={handleMovieClick}/>} />
+              <Route path="movies" element={<Counter />} />
+              {/* <Route path="movies" element={<Movies handleMovieClick={handleMovieClick}/>} /> */}
               <Route path="tvshows" element={<TvShows handleTvClick={handleTvClick}/>} />
             </Routes>
             <MovieOverlay
@@ -96,7 +98,7 @@ const App = () => {
                 isOpen={isModalOpen}
                 onClose={() => setIsModalOpen(false)}
               />
-            </>
+            </> 
           )}
           <Footer />
         </>
