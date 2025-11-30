@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from "react";
-
 import axios from "axios";
 import { ItemsCategory, DataTypes } from "../modules/types_file";
 import noImage from "../assets/noImage.jpg";
