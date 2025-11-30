@@ -2,6 +2,7 @@ import Home from "./pages/Home";
 import TvShows from "./pages/TvShows";
 import { Route, Routes, useLocation } from "react-router-dom";
 import Movies from "./pages/Movies";
+import Counter from "./components/Counter";
 import Navbar from "./components/Navbar";
 import React, { useEffect, useState } from "react";
 import { DataTypes } from "./modules/types_file";
@@ -12,7 +13,8 @@ import Footer from "./components/Footer";
 import MovieOverlay from "./components/MovieOverlay";
 import axios from "axios";
 import TvOverlay from "./components/TvOverlay";
-import Counter from "./pages/Counter";
+import ListView from "./components/List";
+import { AddItem } from "./components/AddItem";
 
 const App = () => {
   const [searchResults, setSearchResults] = useState<DataTypes[]>([]); //* to store the searched results from api
@@ -84,8 +86,14 @@ const App = () => {
             <>
             <Routes>
               <Route path="/" element={<Home handleMovieClick={handleMovieClick}/>} />
-              <Route path="movies" element={<Counter />} />
-              {/* <Route path="movies" element={<Movies handleMovieClick={handleMovieClick}/>} /> */}
+              {/* <Route path="movies" element={
+                 <div className="p-10">
+                  <AddItem />
+                  <ListView />
+                  </div>
+              } /> */}
+              {/* <Route path="movies" element={<Counter />} /> */}
+              <Route path="movies" element={<Movies handleMovieClick={handleMovieClick}/>} />
               <Route path="tvshows" element={<TvShows handleTvClick={handleTvClick}/>} />
             </Routes>
             <MovieOverlay
