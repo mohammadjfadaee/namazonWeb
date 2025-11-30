@@ -1,12 +1,17 @@
 import { configureStore } from "@reduxjs/toolkit";
 import counterReducer from "./counterSlice";
 import listSlice from "./listSlice";
+import searchReducer from "./searchSlice";
+import modalReducer from "./modalSlice";
+import moviesReducer from "./moviesSlice";
 
 export const store = configureStore({
   reducer: {
     counter: counterReducer,
     list : listSlice,
-  
+    search: searchReducer,
+    modal: modalReducer,
+    movies: moviesReducer,
   },
 });
 
