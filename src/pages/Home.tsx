@@ -28,6 +28,7 @@ const Home = ({handleMovieClick} : {handleMovieClick: (movieId:number) => void})
       </div>
     </>
   );
+  
 };
 
 export default Home;
