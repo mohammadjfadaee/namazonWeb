@@ -9,8 +9,6 @@ import {
   upcoming,
 } from "../modules/ApiLiks";
 
-
-
 const Home = ({handleMovieClick} : {handleMovieClick: (movieId:number) => void}) => {
   const chooseWhatToDisplay: ItemsCategory[] = [
     createDisplayItems(now_playing, "Now Playing"),

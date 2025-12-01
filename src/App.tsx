@@ -9,7 +9,6 @@ import LoadingOverlay from "./components/LoadingOverlay";
 import Footer from "./components/Footer";
 import MovieOverlay from "./components/MovieOverlay";
 import TvOverlay from "./components/TvOverlay";
-
 // Redux
 import { useDispatch, useSelector } from "react-redux";
 import {AppDispatch, RootState } from "./store/store";

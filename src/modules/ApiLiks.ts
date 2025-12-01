@@ -20,3 +20,4 @@ export const top_rated_shows = `${baseUrl}/tv/top_rated?api_key=${apiKey}`;
 export const airing_today = `${baseUrl}/tv/airing_today?api_key=${apiKey}`;
 export const detailsTv = `${baseUrl}/tv/tv_id?api_key=${apiKey}`;
 export const similarTv = `${baseUrl}/tv/tv_id/similar?api_key=${apiKey}`;
+ 
