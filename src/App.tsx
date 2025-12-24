@@ -13,7 +13,8 @@ import TvOverlay from "./components/TvOverlay";
 import { useDispatch, useSelector } from "react-redux";
 import {AppDispatch, RootState } from "./store/store";
 import { setQuery, clearSearch, fetchSearchResults } from "./store/searchSlice";
-import { openModal, closeModal } from "./store/modalSlice";
+import { openModal, closeModal } from "./store/modalSlice"; 
+import Counter from "./components/Counter";
 
 const App = () => {
  const dispatch = useDispatch<AppDispatch>();
@@ -35,6 +36,7 @@ const App = () => {
   const handleMovieClick = (movieId: number) => {
     dispatch(openModal(movieId));
   };
+  
   const handleTvClick = (tvId: number) => {
     dispatch(openModal(tvId));
   };
@@ -80,7 +82,8 @@ const App = () => {
           ) : (
             <>
               <Routes>
-                <Route path="/" element={<Home handleMovieClick={handleMovieClick} />} />
+                <Route path="/" element={<Counter/>} />
+                {/* <Route path="/" element={<Home handleMovieClick={handleMovieClick} />} /> */}
                 <Route path="movies" element={<Movies handleMovieClick={handleMovieClick} />} />
                 <Route path="tvshows" element={<TvShows handleTvClick={handleTvClick} />} />
               </Routes>
